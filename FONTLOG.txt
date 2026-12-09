@@ -1,9 +1,9 @@
-FONTLOG for Dec Browser Sans / 덱 브라우저체
+FONTLOG for Mya Browser Sans / 먀 브라우저체
 =============================================
 
 Basic Font Information
 ----------------------
-Dec Browser Sans (덱 브라우저체) is the Hangul and Latin typeface of the Dec browser:
+Mya Browser Sans (먀 브라우저체) is the Hangul and Latin typeface of the Mya browser:
 a geometric sans built from circles, arcs and straight strokes, drawn by script
 (fontTools). Five weights: Light 300, Regular 400, Medium 500, Bold 700, Black 900.
 Coverage: all 11,172 modern Hangul syllables, Hangul compatibility jamo, basic Latin,
@@ -13,13 +13,19 @@ by measurement, without copying any outline from another font.
 
 ChangeLog
 ---------
-2026-12-03 (Seungwon (lumpenop)) Dec Browser Sans Version 1.000
+2026-12-09 (Seungwon (lumpenop)) Renamed to Mya Browser Sans / 먀 브라우저체
+- The browser it was made for is now the Mya browser. The typeface was first released
+  on 2026-12-03 as "Dec Browser Sans" / "덱 브라우저체". Only names changed (font name
+  tables, file names, this repository); outlines and metrics are the same, Version 1.000.
+- Reserved Font Names are now "Mya Browser Sans" and "먀 브라우저체".
+
+2026-12-03 (Seungwon (lumpenop)) Version 1.000 (released as Dec Browser Sans)
 - First public release under the SIL Open Font License 1.1, with Reserved Font
-  Names "Dec Browser Sans" and "덱 브라우저체".
+  Names "Mya Browser Sans" and "먀 브라우저체".
 
 Acknowledgements
 ----------------
 N: Seungwon (lumpenop) / 승원
 D: Design
 - Naming permission for Modified Versions (prefixed names) in NAMING.md.
-- Fonts live under fonts/DecBrowserSans/ so official sub-families can sit beside it.
+- Fonts live under fonts/MyaBrowserSans/ so official sub-families can sit beside it.
